@@ -1,0 +1,671 @@
+﻿<!DOCTYPE html>
+<!-- saved from url=(0050)https://portefolio-lc.w3spaces.com/portefolio.html -->
+<html lang="pt"><head><meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portefólio Primark - Miguel Ângelo Ferreira de Sousa</title>
+    <script src="./portefolio_files/saved_resource"></script>
+    <script src="./portefolio_files/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Custom styles tailored to Primark's distinct cyan brand palette */
+        .brand-text {
+            color: #008ca8 !important;
+        }
+        .brand-bg {
+            background-color: #008ca8 !important;
+        }
+        .brand-bg-hover:hover {
+            background-color: #007086 !important;
+        }
+        .brand-border {
+            border-color: #008ca8 !important;
+        }
+        .card-glow {
+            box-shadow: 0 4px 20px rgba(0, 140, 168, 0.03);
+            transition: all 0.3s ease;
+        }
+        .card-glow:hover {
+            box-shadow: 0 10px 30px rgba(0, 140, 168, 0.08);
+            transform: translateY(-2px);
+        }
+        /* Zoom Modal styles */
+        .modal {
+            transition: opacity 0.25s ease;
+        }
+        body.modal-active {
+            overflow: hidden;
+        }
+        /* Forçar que links normais não fiquem roxos/azuis padrão do navegador */
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        @media (min-width: 1024px) {
+            .lg\:col-span-4 {
+                grid-column: span 4 / span 4;
+            }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.top-0{top:0px}.top-28{top:7rem}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-2\.5{height:0.625rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-auto{height:auto}.max-h-\[140px\]{max-height:140px}.max-h-\[70vh\]{max-height:70vh}.max-h-\[80vh\]{max-height:80vh}.min-h-screen{min-height:100vh}.w-2\.5{width:0.625rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-\[18\%\]{width:18%}.w-\[20\%\]{width:20%}.w-\[22\%\]{width:22%}.w-\[26\%\]{width:26%}.w-\[28\%\]{width:28%}.w-\[36\%\]{width:36%}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-7xl{max-width:80rem}.max-w-full{max-width:100%}.flex-grow{flex-grow:1}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.125rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.125rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-200 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(226 232 240 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-cyan-100{--tw-border-opacity:1;border-color:rgb(207 250 254 / var(--tw-border-opacity, 1))}.border-emerald-100{--tw-border-opacity:1;border-color:rgb(209 250 229 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/50{border-color:rgb(226 232 240 / 0.5)}.border-slate-200\/60{border-color:rgb(226 232 240 / 0.6)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.bg-cyan-50{--tw-bg-opacity:1;background-color:rgb(236 254 255 / var(--tw-bg-opacity, 1))}.bg-cyan-50\/10{background-color:rgb(236 254 255 / 0.1)}.bg-cyan-50\/50{background-color:rgb(236 254 255 / 0.5)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-50\/30{background-color:rgb(248 250 252 / 0.3)}.bg-slate-900\/40{background-color:rgb(15 23 42 / 0.4)}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-\[radial-gradient\(circle_at_top_right\2c rgba\(0\2c 140\2c 168\2c 0\.04\)\2c transparent_45\%\)\]{background-image:radial-gradient(circle at top right,rgba(0,140,168,0.04),transparent 45%)}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pb-4{padding-bottom:1rem}.pt-2{padding-top:0.5rem}.pt-6{padding-top:1.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-cyan-600\/10{--tw-shadow-color:rgb(8 145 178 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-cyan-600 *::selection{--tw-bg-opacity:1;background-color:rgb(8 145 178 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-cyan-600::selection{--tw-bg-opacity:1;background-color:rgb(8 145 178 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50\/80:hover{background-color:rgb(248 250 252 / 0.8)}.hover\:text-slate-600:hover{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 640px){.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}}@media (min-width: 768px){.md\:col-span-2{grid-column:span 2 / span 2}.md\:block{display:block}.md\:w-auto{width:auto}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:p-8{padding:2rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width: 1024px){.lg\:col-span-1{grid-column:span 1 / span 1}.lg\:col-span-3{grid-column:span 3 / span 3}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="bg-slate-50 text-slate-850 min-h-screen flex flex-col selection:bg-cyan-600 selection:text-white">
+
+    <header class="border-b border-slate-200/80 bg-white/80 backdrop-blur sticky top-0 z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="p-2 brand-bg rounded-lg text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="languages" aria-hidden="true" class="lucide lucide-languages w-6 h-6"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight text-slate-900 flex items-center gap-2">
+                        Linguística de Corpus &amp; IA <span class="text-[11px] bg-cyan-50 brand-text px-2.5 py-0.5 rounded-full font-semibold border border-cyan-100">UC Projeto</span>
+                    </h1>
+                    <p class="text-xs text-slate-500">Análise Discursiva, Tradução Automática e Engenharia de Prompt para a Primark</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="https://drive.google.com/drive/folders/19P5pl6QuiIkSRrX6Z0O4r3Rr9ZhCOJMN?usp=drive_link" target="_blank" class="flex items-center gap-2 px-4 py-2 brand-bg brand-bg-hover text-white rounded-lg font-medium text-sm transition-all shadow-md hover:shadow-lg shadow-cyan-600/10">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder-open" aria-hidden="true" class="lucide lucide-folder-open w-4 h-4"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"></path></svg>
+                    Ver Pasta Completa no Drive
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative py-12 px-6 overflow-hidden border-b border-slate-200/60 bg-white">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,140,168,0.04),transparent_45%)]"></div>
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-600 border border-emerald-100 uppercase tracking-wider">Projeto Concluído</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold mt-4 mb-6 text-slate-900 leading-tight">
+                Portefólio Científico-Prático do <br class="hidden md:block">Impacto de LLMs na Tradução de Marca
+            </h2>
+            <p class="text-slate-600 max-w-2xl mx-auto mb-8 text-base md:text-lg">
+                Um estudo comparativo rigoroso focado na <span class="brand-text font-bold">Primark</span> que avalia o comportamento do <span class="font-semibold text-slate-950">ChatGPT</span> e <span class="font-semibold text-slate-950">Claude</span> perante estratégias de marketing evasivo (ME) vs. invasivo (MI), tradução com prompt e tradução humana.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+                <div class="bg-slate-50 border border-slate-200/80 p-4 rounded-xl text-left">
+                    <span class="text-xs text-slate-500 block mb-1">Marca Analisada</span>
+                    <span class="text-base font-bold text-slate-800 block flex items-center gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full brand-bg"></span> Primark
+                    </span>
+                </div>
+                <div class="bg-slate-50 border border-slate-200/80 p-4 rounded-xl text-left">
+                    <span class="text-xs text-slate-500 block mb-1">Par de Línguas</span>
+                    <span class="text-base font-semibold text-slate-800 block">Inglês → Português europeu</span>
+                </div>
+                <div class="bg-slate-50 border border-slate-200/80 p-4 rounded-xl text-left">
+                    <span class="text-xs text-slate-500 block mb-1">Estudante</span>
+                    <span class="text-base font-semibold text-slate-800 block">Miguel Ângelo Ferreira de Sousa</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-6 py-12 flex-grow grid grid-cols-1 lg:grid-cols-4 gap-8">
+        
+        <aside class="lg:col-span-1 space-y-6">
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 sticky top-28 shadow-sm">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layers" aria-hidden="true" class="lucide lucide-layers w-4 h-4 brand-text"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg>
+                    Estrutura de Pastas
+                </h3>
+                <nav class="space-y-1">
+                    <a href="https://drive.google.com/drive/folders/1sQLHKjmp84MNoAYaIU3bz55utpSEDaTC?usp=drive_link" target="_blank" class="flex items-center justify-between p-2.5 rounded-lg text-sm text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                        <span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder" aria-hidden="true" class="lucide lucide-folder w-4 h-4 text-slate-700"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg> textos/</span>
+                        <span class="text-xs bg-slate-100 px-2 py-0.5 rounded text-slate-500">12 txt</span>
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1VWgxmICVIbxD8mMxp67xM2uGDhRdpwDi?usp=drive_link" target="_blank" class="flex items-center justify-between p-2.5 rounded-lg text-sm text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                        <span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder" aria-hidden="true" class="lucide lucide-folder w-4 h-4 text-slate-700"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg> código_python/</span>
+                        <span class="text-xs bg-slate-100 px-2 py-0.5 rounded text-slate-500">2 ipynb</span>
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1HaN-60KnDQwXUoPQZsQ8CHIJiPoEEHpu?usp=drive_link" target="_blank" class="flex items-center justify-between p-2.5 rounded-lg text-sm text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                        <span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder" aria-hidden="true" class="lucide lucide-folder w-4 h-4 text-slate-700"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg> resultados/</span>
+                        <span class="text-xs bg-slate-100 px-2 py-0.5 rounded text-slate-500">CSV/Zips</span>
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1w5EPNhRa3wnQYAdNAhUpPMjckJR6Fu20?usp=drive_link" target="_blank" class="flex items-center justify-between p-2.5 rounded-lg text-sm text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                        <span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder" aria-hidden="true" class="lucide lucide-folder w-4 h-4 text-slate-700"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg> prompts/</span>
+                        <span class="text-xs bg-slate-100 px-2 py-0.5 rounded text-slate-500">4 txt</span>
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+        <div class="lg:col-span-3 space-y-12">
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 card-glow">
+                <h3 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-cyan-50 brand-text flex items-center justify-center text-sm font-bold">🎯</span>
+                    Enquadramento do Projeto
+                </h3>
+                <p class="text-slate-600 leading-relaxed mb-4">
+                    Este portefólio documenta de forma sistemática um fluxo metodológico avançado que cruza a <strong>Linguística de Corpus</strong>, a <strong>IA Generativa</strong> e a <strong>Tradução e Transcriação de Marca</strong>, focado na presença digital da multinacional <strong class="brand-text">Primark</strong>. 
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+                    <div class="p-4 bg-slate-50 border border-slate-200/60 rounded-xl">
+                        <h4 class="font-semibold brand-text text-sm mb-2"> ChatGPT vs Claude </h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Avaliação do desempenho discursivo e sintático de dois dos maiores modelos fundacionais no tratamento de copywriting persuasivo.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200/60 rounded-xl">
+                        <h4 class="font-semibold brand-text text-sm mb-2"> Marketing Invasivo (MI) vs Evasivo (ME) </h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Análise do comportamento e adaptação sintático-lexical de textos reconstruídos sob duas perspetivas comerciais radicalmente opostas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="flex items-center gap-3 border-b border-slate-200 pb-2">
+                    <span class="text-xl">🟦</span>
+                    <h3 class="text-xl font-bold text-slate-900">Etapa Inicial: Corpus e Tradução Sem Prompt</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Parte 1</span>
+                                <span class="text-xs text-slate-400">2 Ficheiros</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Construção do Corpus da Marca</h4>
+                            <p class="text-sm text-slate-500 mb-4">
+                                Seleção e extração das secções "Sobre Nós", "Sustentabilidade" e "Ficha de 3 Produtos" do website oficial da marca escolhida.
+                            </p>
+                            <div class="space-y-1 text-xs font-mono text-slate-800 bg-slate-50 p-3 rounded-lg mb-4 border border-slate-100">
+                                <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> Original_website.txt</div>
+                                <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> Trad_website.txt (Tradução Humana)</div>
+                            </div>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1y8zeB7-0pKOgSHYOFIDEDfSaq-DR7fe-?usp=drive_link" target="_blank" class="w-full text-center py-2 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs brand-text rounded-lg transition-all flex items-center justify-center gap-2 font-semibold">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5 brand-text"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Aceder Pasta Textos_Parte_1
+                        </a>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Parte 2</span>
+                                <span class="text-xs text-slate-400">2 Ficheiros</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Tradução Automática Sem Prompt</h4>
+                            <p class="text-sm text-slate-500 mb-4">
+                                Tradução direta do original utilizando o ChatGPT e Claude num cenário de "zero-shot", avaliando o comportamento padrão de base dos modelos.
+                            </p>
+                            <div class="space-y-1 text-xs font-mono text-slate-800 bg-slate-50 p-3 rounded-lg mb-4 border border-slate-100">
+                                <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> TA_sem_prompt_gpt.txt</div>
+                                <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> TA_sem_prompt_cl.txt</div>
+                            </div>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1mh8lmMy8eTaYRKZ1RNPzBWPchis5x13l?usp=drive_link" target="_blank" class="w-full text-center py-2 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs brand-text rounded-lg transition-all flex items-center justify-center gap-2 font-semibold">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5 brand-text"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Aceder Pasta Textos_Parte_2
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="flex items-center gap-3 border-b border-slate-200 pb-2">
+                    <span class="text-xl">🟦</span>
+                    <h3 class="text-xl font-bold text-slate-900">Parte 3 — Análise, Reformulação e Google Colab 1</h3>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-sm">
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Este passo crucial divide-se na análise linguística inicial do website original da <strong class="brand-text">Primark</strong> e na sua subsequente reformulação discursiva em dois eixos de marketing opostos (ME vs MI).
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-3">
+                            <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Subpastas criadas no Drive:</h5>
+                            <div class="space-y-2 text-xs">
+                                <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-200">
+                                    <span class="text-slate-700 font-medium">📁 textos_Parte_3_análises_originais</span>
+                                    <a href="https://drive.google.com/drive/folders/1TXtmx0awuw7WY5rz1lxlmzZS-tBhMVN2?usp=drive_link" target="_blank" class="brand-text hover:underline flex items-center gap-1 font-semibold">Ver <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-3 h-3"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+                                </div>
+                                <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-200">
+                                    <span class="text-slate-700 font-medium">📁 textos_Parte_3_reformulações</span>
+                                    <a href="https://drive.google.com/drive/folders/1glKN4ymDbhnGJnAtSmAQIUYVxlKtP3PQ?usp=drive_link" target="_blank" class="brand-text hover:underline flex items-center gap-1 font-semibold">Ver <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-3 h-3"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+                                </div>
+                                <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-200">
+                                    <span class="text-slate-700 font-medium">📁 textos_Parte_3_análises_reformulações</span>
+                                    <a href="https://drive.google.com/drive/folders/1TEbDfb-XDlO3q-hgkzu12ZKg4BrmI6Hq?usp=drive_link" target="_blank" class="brand-text hover:underline flex items-center gap-1 font-semibold">Ver <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-3 h-3"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-cyan-50/50 border border-cyan-100 p-4 rounded-xl space-y-3">
+                            <h5 class="text-xs font-bold uppercase tracking-wider brand-text flex items-center gap-1 font-bold">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-spreadsheet" aria-hidden="true" class="lucide lucide-file-spreadsheet w-3.5 h-3.5"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M8 13h2"></path><path d="M14 13h2"></path><path d="M8 17h2"></path><path d="M14 17h2"></path></svg> Output Python do Google Colab 1
+                            </h5>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Após correr o código no Jupyter Notebook/Colab e compilar o ficheiro zip <code class="bg-slate-100 px-1 py-0.5 rounded text-slate-800 font-mono text-[10px] border border-slate-200/50">resultados_analise_marca.zip</code>, os dados foram mapeados nas seguintes tabelas:
+                            </p>
+                            <div class="grid grid-cols-2 gap-2 text-[11px] text-slate-800 font-mono">
+                                <div class="bg-white p-2 rounded border border-slate-200">✓ TABELA_FINAL.csv</div>
+                                <div class="bg-white p-2 rounded border border-slate-200">✓ TABELA_MARCADORES.csv</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border-t border-slate-150 pt-6">
+                        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                            <div>
+                                <h5 class="text-slate-900 font-semibold flex items-center gap-2 text-sm">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="terminal" aria-hidden="true" class="lucide lucide-terminal w-4 h-4 brand-text"><path d="M12 19h8"></path><path d="m4 17 6-6-6-6"></path></svg>
+                                    Notebook: COLAB_1_python_análise_linguistica
+                                </h5>
+                                <p class="text-xs text-slate-500">Notebook com os gráficos de análise linguística e perfis gerados.</p>
+                            </div>
+                            <div class="flex gap-2 w-full md:w-auto justify-end">
+                                <a href="https://colab.research.google.com/drive/11cYemTSMava7JELbujMQCxtIKRFpC1PU" target="_blank" class="w-full md:w-auto text-center px-6 py-2 bg-white hover:bg-slate-50 border border-slate-200 rounded-lg text-xs brand-text font-semibold transition-colors flex items-center justify-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="link" aria-hidden="true" class="lucide lucide-link w-3.5 h-3.5 brand-text"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg> Ver Notebook 1
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="flex items-center gap-3 border-b border-slate-200 pb-2">
+                    <span class="text-xl">🟦</span>
+                    <h3 class="text-xl font-bold text-slate-900">Parte 4 &amp; 5 — Tradução Direcionada com Prompt</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Parte 4</span>
+                                <span class="text-xs text-slate-400">2 Ficheiros</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Tradução com Prompt de Marca</h4>
+                            <p class="text-sm text-slate-500 mb-4">
+                                Aplicação do prompt com restrições discursivas garantir a preservação do rigor técnico, naturalidade linguística e manutenção do tom persuasivo.
+                            </p>
+                            <div class="space-y-1 text-xs font-mono text-slate-800 bg-slate-50 p-3 rounded-lg mb-4 border border-slate-100">
+                                <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> TA_com_prompt_gpt.txt</div>
+                                <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> TA_com_prompt_cl.txt</div>
+                            </div>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/122C1BLvSptE5eezWgvypxDc967Du_RQ1?usp=drive_link" target="_blank" class="w-full text-center py-2 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs brand-text rounded-lg transition-all flex items-center justify-center gap-2 font-semibold">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5 brand-text"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Aceder Pasta Textos_Parte_4
+                        </a>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Parte 5</span>
+                                <span class="text-xs text-slate-400">4 Ficheiros</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Tradução de Textos Reformulados</h4>
+                            <p class="text-sm text-slate-500 mb-4">
+                                Tradução estruturada das 4 variantes geradas na Parte 3 (MI/ME do ChatGPT e Claude) para assegurar o alinhamento estilístico perfeito na língua de chegada.
+                            </p>
+                            <div class="space-y-1 text-xs font-mono text-slate-800 bg-slate-50 p-3 rounded-lg mb-4 text-[11px] border border-slate-100">
+                                <div class="flex items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3 h-3 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> TA_Original_reform_gpt_MI.txt</div>
+                                <div class="flex items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3 h-3 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> TA_Original_reform_cl_MI.txt</div>
+                                <div class="flex items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3 h-3 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> TA_Original_reform_gpt_ME.txt</div>
+                                <div class="flex items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3 h-3 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> TA_Original_reform_cl_ME.txt</div>
+                            </div>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1JmZZJxr0YfheGmCYfMGW2TKoT1clnIDq?usp=drive_link" target="_blank" class="w-full text-center py-2 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs brand-text rounded-lg transition-all flex items-center justify-center gap-2 font-semibold">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5 brand-text"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Aceder Pasta Textos_Parte_5
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="flex items-center gap-3 border-b border-slate-200 pb-2">
+                    <span class="text-xl">🟦</span>
+                    <h3 class="text-xl font-bold text-slate-900">Parte 6 &amp; 7 — Alinhamento LF Aligner &amp; Colab 2</h3>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-sm">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <h4 class="font-semibold text-slate-900 text-base">Alinhamentos Efetuados (LF Aligner)</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Alinhamentos paralelos para verificação de correspondência sintática e lexical das duas vertentes do projeto.</p>
+                            <div class="space-y-2">
+                                <div class="p-3 bg-slate-50 border border-slate-200 rounded-lg flex items-center justify-between text-xs">
+                                    <span class="text-slate-900 font-mono font-medium">Alinhamento 1: Sem Reformulados + TA</span>
+                                    <a href="https://docs.google.com/spreadsheets/d/1XemUo-3-g-DfZ0zyAnNs3ZlVBCKJyvlh/edit?usp=drive_link&amp;ouid=117448371855092382523&amp;rtpof=true&amp;sd=true" target="_blank" class="text-slate-900 hover:text-slate-600 transition-colors flex items-center gap-0.5 font-bold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-4 h-4"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg></a>
+                                </div>
+                                <div class="p-3 bg-slate-50 border border-slate-200 rounded-lg flex items-center justify-between text-xs">
+                                    <span class="text-slate-900 font-mono font-medium">Alinhamento 2: Reformulados + TA</span>
+                                    <a href="https://docs.google.com/spreadsheets/d/148uJ-RHMteHAMJzwAbtxW4HrfG9cP6Hr/edit?usp=drive_link&amp;ouid=117448371855092382523&amp;rtpof=true&amp;sd=true" target="_blank" class="text-slate-900 hover:text-slate-600 transition-colors flex items-center gap-0.5 font-bold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-4 h-4"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <h4 class="font-semibold text-slate-900 text-base">Análise e Distância do Discurso Humano</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">O Script Colab 2 calcula distâncias métricas (lexicais, sintáticas e pragmáticas) em relação ao referencial humano (Trad_Website.txt).</p>
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-200 text-xs">
+                                    <span class="text-slate-700 font-medium">📁 resultados_Parte_7_tabelas</span>
+                                    <a href="https://drive.google.com/drive/folders/1hMfDJvKLBIVg3XW6HVAoYr2yBNaHp0za?usp=drive_link" target="_blank" class="brand-text hover:underline flex items-center gap-1 font-semibold">Ver <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-3 h-3"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+                                </div>
+                                <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-200 text-xs">
+                                    <span class="text-slate-700 font-medium">📁 resultados_analise_traducoes</span>
+                                    <a href="https://drive.google.com/drive/folders/1tMohLehBFx4tiNq0lQ90SRsYm0BZ2rwf?usp=drive_link" target="_blank" class="brand-text hover:underline flex items-center gap-1 font-semibold">Ver <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right w-3 h-3"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border-t border-slate-150 pt-6">
+                        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                            <div>
+                                <h5 class="text-slate-900 font-semibold flex items-center gap-2 text-sm">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="terminal" aria-hidden="true" class="lucide lucide-terminal w-4 h-4 brand-text"><path d="M12 19h8"></path><path d="m4 17 6-6-6-6"></path></svg>
+                                    Notebook: COLAB_2_análise_traduções
+                                </h5>
+                                <p class="text-xs text-slate-500">Notebook com os gráficos de alinhamento, distâncias discursivas e análise.</p>
+                            </div>
+                            <div class="flex gap-2 w-full md:w-auto justify-end">
+                                <a href="https://colab.research.google.com/drive/1vMwEWz6bzedfsWob-1wGDahpYGCKdXBT" target="_blank" class="w-full md:w-auto text-center px-6 py-2 bg-white hover:bg-slate-50 border border-slate-200 rounded-lg text-xs brand-text font-semibold transition-colors flex items-center justify-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="link" aria-hidden="true" class="lucide lucide-link w-3.5 h-3.5 brand-text"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg> Ver Notebook 2
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="flex items-center gap-3 border-b border-slate-200 pb-2">
+                    <span class="text-xl">🟦</span>
+                    <h3 class="text-xl font-bold text-slate-900">Parte 8 &amp; 9 — Proposta de Reformulação e Refinamento</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-sm card-glow md:col-span-2">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-semibold bg-cyan-50 brand-text px-2.5 py-1 rounded-md">Parte 8</span>
+                                <h4 class="font-bold text-slate-900 text-xl">Proposta de Novo Prompt &amp; Transição Discursiva (CCU)</h4>
+                            </div>
+                            <span class="text-xs text-slate-400 font-medium">1 Ficheiro + Matriz Analítica</span>
+                        </div>
+                        
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Construção de um prompt autoral otimizado assente na <strong>Conversão Centrada no Utilizador (CCU)</strong>. Abaixo apresenta-se a matriz analítica exaustiva que detalha a transformação linguística e estrutural do discurso corporativo para um ecossistema digital intuitivo, mantendo a equivalência factual em inglês.
+                        </p>
+
+                        <div class="overflow-x-auto border border-slate-200 rounded-xl">
+                            <table class="w-full text-left border-collapse text-xs">
+                                <thead>
+                                    <tr class="bg-slate-50 border-b border-slate-200 text-slate-700 font-semibold">
+                                        <th class="p-3.5 w-[28%]">Excerto Original (EN)</th>
+                                        <th class="p-3.5 w-[28%]">Texto Reformulado Otimizado (EN)</th>
+                                        <th class="p-3.5 w-[18%]">Tipo de Modificação</th>
+                                        <th class="p-3.5 w-[26%]">Justificação / Impacto Linguístico</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200 text-slate-600 bg-white">
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"Primark was founded on a mission that everyone deserves to look and feel good – without paying more."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"Primark was born from a simple but powerful idea: that looking and feeling good should be within everyone's reach."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">Humanização de Tom e Ativação</td>
+                                        <td class="p-3.5 leading-relaxed">Substituiu-se a fórmula comercial e impessoal <em>"founded on a mission"</em> por uma narrativa mais calorosa e emotiva (ME), eliminando a tradução artificial e literal para elevar o valor simbólico de autoestima.</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"Primark is built on a belief and passion for physical stores – helping to bring high streets and retail centres to life..."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"For Primark, the store is more than a place to shop. It's a space to discover, explore and enjoy..."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">Simplificação Sintática</td>
+                                        <td class="p-3.5 leading-relaxed">Eliminou-se a voz passiva <em>"is built on"</em> e quebrou-se o período longo em frases independentes. O foco passa do jargão de retalho para a experiência prática de descoberta do cliente.</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"A wide-reaching sustainability strategy Primark Cares, designed to reduce fashion waste, halve carbon emissions..."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"Primark is also committed to making that experience mean something beyond the moment of purchase – by giving clothes a longer life, protecting the planet..."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">Substituição de Jargão</td>
+                                        <td class="p-3.5 leading-relaxed">A expressão <em>"wide-reaching sustainability strategy"</em> constitui jargão institucional vago. Foi substituída por compromissos ativos e verbos de ação tangíveis, facilitando a leitura rápida e clara.</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"What we won’t make you choose between is breathability, sweat-wicking capabilities and agile four-way stretch."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"Every piece guarantees three core promises: breathability, rapid sweat-wicking, and seamless movement that adapts to you."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">Ativação de Benefício (Híbrido)</td>
+                                        <td class="p-3.5 leading-relaxed">Desfaz uma negação sintática longa e complexa. Apresenta as especificações técnicas de produto (MI) através de uma estrutura afirmativa linear, minimizando o esforço cognitivo.</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"Low-impact, core-focused movements mean your workout outfits can lean towards comfort and layering while still feeling secure."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"Buttery soft and smooth support, designed to move with you through every low-impact session – offering pure comfort and quiet confidence."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">Orientação para a Utilidade</td>
+                                        <td class="p-3.5 leading-relaxed">Substitui a explicação teórica densa sobre a biomecânica do exercício físico (<em>"core-focused movements"</em>) pelo benefício sensorial imediato que o utilizador vai usufruir na prática.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                            <div class="space-y-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">Arquitetura de Fluxo Relacionada:</span>
+                                <div class="relative group overflow-hidden rounded-xl border border-slate-200 cursor-pointer" onclick="openZoomModal(&#39;proposta_parte_8_plantuml_chatgpt.png&#39;, &#39;Matriz de Transição Discursiva: Original vs. Reformulação&#39;)">
+                                    <img src="proposta_parte_8_plantuml_chatgpt.png" alt="Matriz de Transição Discursiva" class="w-full h-auto object-cover max-h-[140px] group-hover:scale-105 transition-transform duration-300">
+                                    <div class="absolute inset-0 bg-slate-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white font-medium text-xs gap-1.5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in" aria-hidden="true" class="lucide lucide-zoom-in w-4 h-4"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="11" x2="11" y1="8" y2="14"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg> Ampliar Diagrama
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex flex-col justify-end space-y-3">
+                                <div class="text-xs font-mono text-slate-800 bg-slate-50 p-3 rounded-lg border border-slate-100">
+                                    <span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-code-2" aria-hidden="true" class="lucide lucide-file-code-2 w-4 h-4 text-slate-700"><path d="M4 12.15V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3.35"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="m5 16-3 3 3 3"></path><path d="m9 22 3-3-3-3"></path></svg> proposta_de_reformulação_parte_8.txt</span>
+                                </div>
+                                <a href="https://drive.google.com/file/d/1bhTlwo7o0A6T1X3D_VGyGtA6ziwtUlyg/view?usp=drive_link" target="_blank" class="w-full text-center py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs brand-text rounded-lg transition-all flex items-center justify-center gap-2 font-semibold">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5 brand-text"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Abrir Ficheiro de Proposta no Drive
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-sm card-glow md:col-span-2">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-semibold bg-cyan-50 brand-text px-2.5 py-1 rounded-md">Parte 9</span>
+                                <h4 class="font-bold text-slate-900 text-xl">Comparação, PlantUML &amp; Matriz de Comparação Linguística</h4>
+                            </div>
+                            <span class="text-xs text-slate-400 font-medium">2 Ficheiros + Meta-Análise Teórica</span>
+                        </div>
+                        
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Refinamento sistemático e representação estrutural da arquitetura do prompt comparativo final. A matriz abaixo apresenta o cruzamento metodológico detalhado (Linguística de Corpus, Sintaxe Funcional, Halliday, Análise do Discurso e Copywriting) aplicado aos blocos focados no ecossistema de sustentabilidade e na coleção Rita Ora, demonstrando empiricamente o impacto transformador no ambiente digital.
+                        </p>
+
+                        <div class="overflow-x-auto border border-slate-200 rounded-xl">
+                            <table class="w-full text-left border-collapse text-xs">
+                                <thead>
+                                    <tr class="bg-slate-50 border-b border-slate-200 text-slate-700 font-semibold">
+                                        <th class="p-3.5 w-[22%]">Excerto Original (EN)</th>
+                                        <th class="p-3.5 w-[22%]">Texto Reformulado Otimizado (EN)</th>
+                                        <th class="p-3.5 w-[20%]">Dimensões Teóricas Aplicadas</th>
+                                        <th class="p-3.5 w-[36%]">Justificação / Impacto Linguístico</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200 text-slate-600 bg-white">
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"Our hope is that by sharing what our clothes are made from, we can help everyone make more positive choices..."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"By being transparent about its materials and processes, Primark hopes to make it easier for everyone to choose with intention."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">
+                                            <ul class="list-disc list-inside space-y-0.5 font-normal text-slate-500">
+                                                <li>Halliday: Metafunção Ideacional e Textual</li>
+                                                <li>Análise do Discurso: Autoridade discursiva</li>
+                                            </ul>
+                                        </td>
+                                        <td class="p-3.5 leading-relaxed">Substitui a expressão de desejo passiva (<em>"Our hope is that"</em>) por uma estrutura de agência focada na ação (<em>"By being transparent"</em>). Transforma o conceito vago de <em>"positive choices"</em> na meta de <em>lifestyle</em> <em>"choose with intention"</em>, elevando a autoridade ética da marca.</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"That’s why we are working hard to reduce our impact on the planet. Discover what we’re doing..."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"The world we live in is worth protecting — and Primark takes that responsibility seriously. The brand is actively working to reduce its environmental footprint..."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">
+                                            <ul class="list-disc list-inside space-y-0.5 font-normal text-slate-500">
+                                                <li>Sintaxe: Subordinação e coordenação adversativa</li>
+                                                <li>Marketing: Benefícios vs. características</li>
+                                            </ul>
+                                        </td>
+                                        <td class="p-3.5 leading-relaxed">Elimina o conector causal simplista e infantilizado (<em>"That's why"</em>), introduzindo uma asserção de valor universal (<em>"is worth protecting"</em>). A agência passa do "nós" corporativo (<em>"we are working"</em>) para a personificação institucional (<em>"The brand is actively working"</em>).</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"We work closely with our suppliers and their factories and we always return at least once a year to make sure our standards are being maintained."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"The brand maintains close, ongoing relationships with its suppliers and their factories — visiting at least once a year to ensure that its standards are not just written commitments, but lived realities."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">
+                                            <ul class="list-disc list-inside space-y-0.5 font-normal text-slate-500">
+                                                <li>Linguística de Corpus: Colocações metafóricas</li>
+                                                <li>Análise do Discurso: Poder e proximidade</li>
+                                            </ul>
+                                        </td>
+                                        <td class="p-3.5 leading-relaxed">Rompe a coordenação aditiva repetitiva (<em>"and... and"</em>), densificando o período com uma subordinação participial (<em>"visiting..."</em>) e um contraste adversativo final (<em>"not just... but..."</em>). Substitui a verificação burocrática por uma validação moral de <em>"lived realities"</em>.</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"What we won’t make you choose between is breathability, sweat-wicking capabilities and agile four-way stretch."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"Whatever you're doing, breathability, sweat management and freedom of movement come as standard."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">
+                                            <ul class="list-disc list-inside space-y-0.5 font-normal text-slate-500">
+                                                <li>Sintaxe: Extensão e complexidade frásica</li>
+                                                <li>Copywriting: Densidade de prova / Micro-CTA</li>
+                                            </ul>
+                                        </td>
+                                        <td class="p-3.5 leading-relaxed">Desfaz uma clivagem sintática longa e uma dupla negação desnecessária (<em>"What we won't make you choose between"</em>). O jargão puramente utilitário e técnico (<em>"agile four-way stretch"</em>) é convertido num benefício direto de UX desimpedida: <em>"freedom of movement"</em>.</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"Low-impact, core-focused movements mean your workout outfits can lean towards comfort and layering while still feeling secure."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"The Buttery Soft™ and smooth support pieces in this collection are designed to support that feeling — offering a sense of ease and security without ever getting in your way."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">
+                                            <ul class="list-disc list-inside space-y-0.5 font-normal text-slate-500">
+                                                <li>Halliday: Metafunção Interpessoal</li>
+                                                <li>Fenomenologia: Sensações corporais</li>
+                                            </ul>
+                                        </td>
+                                        <td class="p-3.5 leading-relaxed">Abandona a explicação biomecânica e didática do exercício físico (<em>"core-focused movements mean"</em>) e foca-se na fenomenologia do consumidor. A roupa deixa de ser um objeto passivo e passa a ser um agente de mindfulness (<em>"offering a sense of ease"</em>).</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"The windproof tech jacket... is a no-brainer for your cold-weather runs. Featuring an adjustable cinched waist..."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"The windproof tech jacket... is designed for the days when the weather doesn't cooperate but you show up anyway. With an adjustable waist..."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">
+                                            <ul class="list-disc list-inside space-y-0.5 font-normal text-slate-500">
+                                                <li>Análise do Discurso: Posicionamento e agência</li>
+                                                <li>Copywriting: Intensidade persuasiva</li>
+                                            </ul>
+                                        </td>
+                                        <td class="p-3.5 leading-relaxed">Substitui o cliché comercial e informal (<em>"no-brainer"</em>) por uma narrativa de superação e validação da identidade do atleta (<em>"when the weather doesn't cooperate but you show up anyway"</em>), criando um gatilho de proximidade emocional muito mais forte.</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="p-3.5 font-mono text-[11px] text-slate-700 bg-slate-50/30">"Accessorising when it comes to activewear is, of course, largely focused on practicality, but that doesn’t mean sacrificing aesthetic."</td>
+                                        <td class="p-3.5 font-mono text-[11px] brand-text font-medium bg-cyan-50/10">"Accessories don't have to be an afterthought. The sneakerina — part trainer, part ballet flat — moves with you from studio to street without missing a beat."</td>
+                                        <td class="p-3.5 font-semibold text-slate-800">
+                                            <ul class="list-disc list-inside space-y-0.5 font-normal text-slate-500">
+                                                <li>Gramática: Estrutura aforística (Slogans)</li>
+                                                <li>Linguística do Marketing: Hierarquia informacional</li>
+                                            </ul>
+                                        </td>
+                                        <td class="p-3.5 leading-relaxed">Converte uma frase defensiva e justificativa carregada de advérbios (<em>"largely focused", "of course"</em>) numa afirmação aforística categórica (<em>"Accessories don't have to be an afterthought"</em>). Introduz ritmo e dynamism através da metáfora idiomática <em>"without missing a beat"</em>.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                            <div class="space-y-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">Arquitetura de Fluxo Relacionada (PlantUML):</span>
+                                <div class="relative group overflow-hidden rounded-xl border border-slate-200 cursor-pointer" onclick="openZoomModal(&#39;plantuml_chatgpt.png&#39;, &#39;Análise de Discurso Primark (Original vs. Reformulação)&#39;)">
+                                    <img src="plantuml_chatgpt.png" alt="Análise de Discurso Primark" class="w-full h-auto object-cover max-h-[140px] group-hover:scale-105 transition-transform duration-300">
+                                    <div class="absolute inset-0 bg-slate-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white font-medium text-xs gap-1.5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in" aria-hidden="true" class="lucide lucide-zoom-in w-4 h-4"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="11" x2="11" y1="8" y2="14"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg> Ampliar Diagrama
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex flex-col justify-end space-y-3">
+                                <div class="space-y-1 text-xs font-mono text-slate-800 bg-slate-50 p-3 rounded-lg border border-slate-100">
+                                    <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" aria-hidden="true" class="lucide lucide-file-text w-3.5 h-3.5 text-slate-700"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> prompt_final.txt</div>
+                                    <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="image" aria-hidden="true" class="lucide lucide-image w-3.5 h-3.5 text-slate-700"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg> prompt_plantuml.puml</div>
+                                </div>
+                                <a href="https://drive.google.com/drive/folders/1x_DSAt2gi3HGj2WAv7EYQkBhoFtw5Gle?usp=drive_link" target="_blank" class="w-full text-center py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs brand-text rounded-lg transition-all flex items-center justify-center gap-2 font-semibold">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="external-link" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5 brand-text"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Ver Pasta de Prompts (Parte 9)
+                                </a>
+                            </div>
+                        </div>
+                    </div></div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4 bg-cyan-50/50 border border-cyan-100 rounded-2xl p-6 md:p-8 space-y-4 shadow-sm">
+                <h4 class="text-lg font-bold brand-text flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clipboard-list" aria-hidden="true" class="lucide lucide-clipboard-list w-5 h-5"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path></svg>
+                    Principais Conclusões do Estudo (Primark)
+                </h4>
+                <div class="text-sm text-slate-600 space-y-3 leading-relaxed">
+                    <p>
+                        <strong>1. Comportamento Sem Prompt:</strong> O ChatGPT tendeu a soluções estilisticamente mais seguras e lineares, enquanto o Claude demonstrou um léxico ligeiramente mais rico e complexidades sintáticas mais adequadas para o mercado alvo.
+                    </p>
+                    <p>
+                        <strong>2. O impacto de ME vs MI:</strong> A reformulação em Marketing Invasivo (MI) aumentou exponencialmente o uso de verbos imperativos, modalidade apreciação-deôntica forte e referências diretas ao utilizador ("tu/você"). Pelo contrário, o Marketing Evasivo (ME) reforçou a modalidade epistémica mitigada, passivas e linguagem experiencial de baixa asserção.
+                    </p>
+                </div>
+            </div>
+
+        
+    </main>
+
+    <div id="zoomModal" class="modal fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/90 backdrop-blur-sm opacity-0 pointer-events-none">
+        <div class="relative max-w-5xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl">
+            <div class="flex items-center justify-between p-4 border-b border-slate-200">
+                <h5 id="modalTitle" class="font-bold text-slate-900 text-base md:text-lg">Análise de Discurso Primark (Original vs. Reformulação)</h5>
+                <button onclick="closeZoomModal()" class="p-1 rounded-lg hover:bg-slate-100 text-slate-500 hover:text-slate-800 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x w-6 h-6"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+                </button>
+            </div>
+            <div class="p-4 overflow-y-auto max-h-[80vh] flex items-center justify-center bg-slate-50">
+                <img id="modalImage" src="plantuml_chatgpt.png" alt="Diagrama Ampliado" class="max-w-full h-auto max-h-[70vh] rounded-lg shadow-inner">
+            </div>
+        </div>
+    </div>
+
+    <footer class="border-t border-slate-200 bg-white px-6 py-8 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>© 2026 UC Projeto - Linguística de Corpus, IA Generativa, Copywriting e Tradução.</p>
+            <p>Criado em conformidade com as diretivas metodológicas por Miguel Ângelo Ferreira de Sousa.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        function openZoomModal(imageSrc, titleText) {
+            const modal = document.getElementById('zoomModal');
+            const modalImg = document.getElementById('modalImage');
+            const modalTitle = document.getElementById('modalTitle');
+            
+            modalImg.src = imageSrc;
+            modalTitle.innerText = titleText;
+            
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            document.body.classList.add('modal-active');
+        }
+
+        function closeZoomModal() {
+            const modal = document.getElementById('zoomModal');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            document.body.classList.remove('modal-active');
+        }
+
+        // Fechar modal ao clicar fora do conteúdo principal
+        document.getElementById('zoomModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeZoomModal();
+            }
+        });
+    </script>
+
+</body></html>
+
+
+
+
+
